@@ -1,0 +1,1413 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\ucescanaobucicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\ucescanaobucicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\ucescenaobucidto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\ucescenaobucidto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\ucesnicisastankacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\ucesnicisastankacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\ucesniksastankadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\ucesniksastankadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\spoljnisaradnicicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\spoljnisaradnicicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\spoljnisaradnikdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\spoljnisaradnikdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\entiteti\\spoljnisaradnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\entiteti\\spoljnisaradnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\administrativnoosobljecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\administrativnoosobljecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\administrativnoosobljedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\administrativnoosobljedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\entiteti\\administrativnoosoblje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\entiteti\\administrativnoosoblje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\doktorandicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\doktorandicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\doktoranddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\doktoranddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\entiteti\\doktorand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\entiteti\\doktorand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\istrazivacicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\istrazivacicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\istrazivacdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\istrazivacdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\entiteti\\istrazivac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\entiteti\\istrazivac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\rezultatistrazivacicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\rezultatistrazivacicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\rezultatistrazivacdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\rezultatistrazivacdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\rezultatfinansiranjecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\rezultatfinansiranjecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\rezultatfinansiranjedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\rezultatfinansiranjedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\rezultatpartnericontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\rezultatpartnericontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\rezultatpartnerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\rezultatpartnerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\rezultatizadacicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\rezultatizadacicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\rezultatzadatakdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\rezultatzadatakdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\entiteti\\rezultat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\entiteti\\rezultat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\partneriradnipaketicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\partneriradnipaketicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\partnerradnipaketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\partnerradnipaketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\ucescapartneranaprojektucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\ucescapartneranaprojektucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\ucescepartneranaprojektudto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\ucescepartneranaprojektudto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\kontaktosobepartneracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\kontaktosobepartneracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\kontaktosobapartneradto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\kontaktosobapartneradto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\entiteti\\kontaktosobapartnera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\entiteti\\kontaktosobapartnera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\partneriukonzorcijumucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\partneriukonzorcijumucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\partnerukonzorcijumudto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\partnerukonzorcijumudto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\konzorcioniugovoricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\konzorcioniugovoricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\konzorcioniugovordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\konzorcioniugovordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\entiteti\\konzorcioniugovor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\entiteti\\konzorcioniugovor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\indikatoriprojektacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\indikatoriprojektacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\indikatorprojektadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\indikatorprojektadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\entiteti\\indikatorprojekta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\entiteti\\indikatorprojekta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\medjunarodniprojekticontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\medjunarodniprojekticontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\medjunarodniprojekatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\medjunarodniprojekatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\entiteti\\medjunarodniprojekat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\entiteti\\medjunarodniprojekat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\diseminacioneaktivnosticontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\diseminacioneaktivnosticontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\diseminacionaaktivnostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\diseminacionaaktivnostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\entiteti\\diseminacionaaktivnost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\entiteti\\diseminacionaaktivnost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\obukeradionicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\obukeradionicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\obukaradionicadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\obukaradionicadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\entiteti\\obukaradionica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\entiteti\\obukaradionica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\sastancicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\sastancicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\sastanakdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\sastanakdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\entiteti\\sastanak.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\entiteti\\sastanak.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\mobilnostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\mobilnostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\mobilnosticontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\mobilnosticontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\entiteti\\mobilnost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\entiteti\\mobilnost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\patenticontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\patenticontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\patentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\patentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\entiteti\\patent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\entiteti\\patent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\dataseticontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\dataseticontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\datasetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\datasetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\entiteti\\dataset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\entiteti\\dataset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\softvercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\softvercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\softverdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\softverdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\entiteti\\softver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\entiteti\\softver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\publikacijecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\publikacijecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\publikacijadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\publikacijadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\finansijskiizvoricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\finansijskiizvoricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\finansijskiizvordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\finansijskiizvordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\entiteti\\finansijskiizvor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\entiteti\\finansijskiizvor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\angazovanjedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\angazovanjedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\entiteti\\angazovanje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\entiteti\\angazovanje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\angazovanjacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\angazovanjacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\rezultaticontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\rezultaticontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\rezultatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\rezultatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\zadacicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\zadacicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\zadatakdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\zadatakdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\entiteti\\zadatak.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\entiteti\\zadatak.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\radnipaketicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\radnipaketicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\radnipaketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\radnipaketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\entiteti\\radnipaket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\entiteti\\radnipaket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\osobecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\osobecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\osobadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\osobadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\entiteti\\osoba.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\entiteti\\osoba.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\controllers\\projekticontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\controllers\\projekticontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\dto\\projekatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\dto\\projekatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|c:\\users\\korisnik\\source\\repos\\istrazivackiprojektiweb\\istrazivackiprojektiweb\\databese\\datalayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462EA524-4443-1896-DEAA-C9D66F311355}|IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB.csproj|solutionrelative:istrazivackiprojektiweb\\databese\\datalayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UcescaNaObuciController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\UcescaNaObuciController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\UcescaNaObuciController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\UcescaNaObuciController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\UcescaNaObuciController.cs",
+              "ViewState": "AgIAANkAAAAAAAAAAAAmwPMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T02:06:59.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Program.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Program.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Program.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T22:34:41.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UcesceNaObuciDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\UcesceNaObuciDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\UcesceNaObuciDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\UcesceNaObuciDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\UcesceNaObuciDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T02:06:47.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UcesniciSastankaController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\UcesniciSastankaController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\UcesniciSastankaController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\UcesniciSastankaController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\UcesniciSastankaController.cs",
+              "ViewState": "AgIAAN4AAAAAAAAAAAAmwPgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T02:05:20.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UcesnikSastankaDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\UcesnikSastankaDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\UcesnikSastankaDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\UcesnikSastankaDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\UcesnikSastankaDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T02:05:06.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SpoljniSaradniciController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\SpoljniSaradniciController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\SpoljniSaradniciController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\SpoljniSaradniciController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\SpoljniSaradniciController.cs",
+              "ViewState": "AgIAALMAAAAAAAAAAAAiwMwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T02:03:52.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SpoljniSaradnikDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\SpoljniSaradnikDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\SpoljniSaradnikDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\SpoljniSaradnikDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\SpoljniSaradnikDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T02:03:39.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SpoljniSaradnik.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\SpoljniSaradnik.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Entiteti\\SpoljniSaradnik.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\SpoljniSaradnik.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Entiteti\\SpoljniSaradnik.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T02:03:28.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdministrativnoOsobljeController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\AdministrativnoOsobljeController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\AdministrativnoOsobljeController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\AdministrativnoOsobljeController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\AdministrativnoOsobljeController.cs",
+              "ViewState": "AgIAALMAAAAAAAAAAAAiwMwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T02:02:28.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdministrativnoOsobljeDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\AdministrativnoOsobljeDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\AdministrativnoOsobljeDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\AdministrativnoOsobljeDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\AdministrativnoOsobljeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T02:02:16.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdministrativnoOsoblje.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\AdministrativnoOsoblje.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Entiteti\\AdministrativnoOsoblje.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\AdministrativnoOsoblje.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Entiteti\\AdministrativnoOsoblje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T02:01:58.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DoktorandiController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\DoktorandiController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\DoktorandiController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\DoktorandiController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\DoktorandiController.cs",
+              "ViewState": "AgIAAPoAAAAAAAAAAAAiwBMBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T01:57:05.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DoktorandDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\DoktorandDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\DoktorandDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\DoktorandDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\DoktorandDto.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAmwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T01:56:50.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Doktorand.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\Doktorand.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Entiteti\\Doktorand.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\Doktorand.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Entiteti\\Doktorand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T01:56:35.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IstrazivaciController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\IstrazivaciController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\IstrazivaciController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\IstrazivaciController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\IstrazivaciController.cs",
+              "ViewState": "AgIAAMwAAAAAAAAAAAAuwOEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:52:10.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IstrazivacDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\IstrazivacDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\IstrazivacDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\IstrazivacDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\IstrazivacDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:51:19.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Istrazivac.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\Istrazivac.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Entiteti\\Istrazivac.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\Istrazivac.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Entiteti\\Istrazivac.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:50:43.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RezultatIstrazivaciController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\RezultatIstrazivaciController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\RezultatIstrazivaciController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\RezultatIstrazivaciController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\RezultatIstrazivaciController.cs",
+              "ViewState": "AgIAANAAAAAAAAAAAAAmwOoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:48:23.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RezultatIstrazivacDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\RezultatIstrazivacDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\RezultatIstrazivacDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\RezultatIstrazivacDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\RezultatIstrazivacDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:48:10.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RezultatFinansiranjeController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\RezultatFinansiranjeController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\RezultatFinansiranjeController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\RezultatFinansiranjeController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\RezultatFinansiranjeController.cs",
+              "ViewState": "AgIAAMwAAAAAAAAAAAAmwOYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:45:38.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RezultatFinansiranjeDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\RezultatFinansiranjeDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\RezultatFinansiranjeDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\RezultatFinansiranjeDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\RezultatFinansiranjeDto.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAmwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:44:16.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "RezultatPartneriController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\RezultatPartneriController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\RezultatPartneriController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\RezultatPartneriController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\RezultatPartneriController.cs",
+              "ViewState": "AgIAAMUAAAAAAAAAAAAmwN8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:42:41.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RezultatPartnerDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\RezultatPartnerDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\RezultatPartnerDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\RezultatPartnerDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\RezultatPartnerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:42:27.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "RezultatiZadaciController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\RezultatiZadaciController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\RezultatiZadaciController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\RezultatiZadaciController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\RezultatiZadaciController.cs",
+              "ViewState": "AgIAAO0AAAAAAAAAAAAmwAcBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:40:19.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "RezultatZadatakDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\RezultatZadatakDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\RezultatZadatakDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\RezultatZadatakDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\RezultatZadatakDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:40:04.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Rezultat.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\Rezultat.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Entiteti\\Rezultat.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\Rezultat.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Entiteti\\Rezultat.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:38:44.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PartneriRadniPaketiController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\PartneriRadniPaketiController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\PartneriRadniPaketiController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\PartneriRadniPaketiController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\PartneriRadniPaketiController.cs",
+              "ViewState": "AgIAAMsAAAAAAAAAAAAmwOUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:37:11.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PartnerRadniPaketDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\PartnerRadniPaketDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\PartnerRadniPaketDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\PartnerRadniPaketDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\PartnerRadniPaketDto.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAmwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:36:54.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UcescaPartneraNaProjektuController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\UcescaPartneraNaProjektuController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\UcescaPartneraNaProjektuController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\UcescaPartneraNaProjektuController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\UcescaPartneraNaProjektuController.cs",
+              "ViewState": "AgIAANQAAAAAAAAAAAAmwO4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:34:28.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UcescePartneraNaProjektuDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\UcescePartneraNaProjektuDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\UcescePartneraNaProjektuDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\UcescePartneraNaProjektuDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\UcescePartneraNaProjektuDto.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAmwA4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:34:04.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "KontaktOsobePartneraController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\KontaktOsobePartneraController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\KontaktOsobePartneraController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\KontaktOsobePartneraController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\KontaktOsobePartneraController.cs",
+              "ViewState": "AgIAANkAAAAAAAAAAAAiwPIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:32:34.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "KontaktOsobaPartneraDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\KontaktOsobaPartneraDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\KontaktOsobaPartneraDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\KontaktOsobaPartneraDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\KontaktOsobaPartneraDto.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAmwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:32:22.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "KontaktOsobaPartnera.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\KontaktOsobaPartnera.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Entiteti\\KontaktOsobaPartnera.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\KontaktOsobaPartnera.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Entiteti\\KontaktOsobaPartnera.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:32:07.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "PartneriUKonzorcijumuController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\PartneriUKonzorcijumuController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\PartneriUKonzorcijumuController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\PartneriUKonzorcijumuController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\PartneriUKonzorcijumuController.cs",
+              "ViewState": "AgIAAMUAAAAAAAAAAAAmwN8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:30:18.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "PartnerUKonzorcijumuDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\PartnerUKonzorcijumuDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\PartnerUKonzorcijumuDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\PartnerUKonzorcijumuDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\PartnerUKonzorcijumuDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:29:52.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "KonzorcioniUgovoriController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\KonzorcioniUgovoriController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\KonzorcioniUgovoriController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\KonzorcioniUgovoriController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\KonzorcioniUgovoriController.cs",
+              "ViewState": "AgIAANAAAAAAAAAAAAAiwOkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:28:07.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "KonzorcioniUgovorDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\KonzorcioniUgovorDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\KonzorcioniUgovorDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\KonzorcioniUgovorDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\KonzorcioniUgovorDto.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAmwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:27:44.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "KonzorcioniUgovor.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\KonzorcioniUgovor.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Entiteti\\KonzorcioniUgovor.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\KonzorcioniUgovor.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Entiteti\\KonzorcioniUgovor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:24:58.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IndikatoriProjektaController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\IndikatoriProjektaController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\IndikatoriProjektaController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\IndikatoriProjektaController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\IndikatoriProjektaController.cs",
+              "ViewState": "AgIAAOoAAAAAAAAAAAAiwAMBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:20:44.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IndikatorProjektaDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\IndikatorProjektaDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\IndikatorProjektaDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\IndikatorProjektaDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\IndikatorProjektaDto.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAmwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:20:25.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IndikatorProjekta.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\IndikatorProjekta.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Entiteti\\IndikatorProjekta.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\IndikatorProjekta.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Entiteti\\IndikatorProjekta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:20:02.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "MedjunarodniProjektiController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\MedjunarodniProjektiController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\MedjunarodniProjektiController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\MedjunarodniProjektiController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\MedjunarodniProjektiController.cs",
+              "ViewState": "AgIAANcAAAAAAAAAAAAiwPAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:18:27.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "MedjunarodniProjekatDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\MedjunarodniProjekatDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\MedjunarodniProjekatDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\MedjunarodniProjekatDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\MedjunarodniProjekatDto.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAmwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:18:16.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "MedjunarodniProjekat.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\MedjunarodniProjekat.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Entiteti\\MedjunarodniProjekat.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\MedjunarodniProjekat.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Entiteti\\MedjunarodniProjekat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:17:58.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "DiseminacioneAktivnostiController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\DiseminacioneAktivnostiController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\DiseminacioneAktivnostiController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\DiseminacioneAktivnostiController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\DiseminacioneAktivnostiController.cs",
+              "ViewState": "AgIAAAQBAAAAAAAAAAAiwB0BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:16:57.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "DiseminacionaAktivnostDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\DiseminacionaAktivnostDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\DiseminacionaAktivnostDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\DiseminacionaAktivnostDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\DiseminacionaAktivnostDto.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAmwDUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:16:44.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "DiseminacionaAktivnost.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\DiseminacionaAktivnost.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Entiteti\\DiseminacionaAktivnost.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\DiseminacionaAktivnost.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Entiteti\\DiseminacionaAktivnost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:16:23.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ObukeRadioniceController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\ObukeRadioniceController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\ObukeRadioniceController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\ObukeRadioniceController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\ObukeRadioniceController.cs",
+              "ViewState": "AgIAAM0AAAAAAAAAAAAiwOYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:15:23.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ObukaRadionicaDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\ObukaRadionicaDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\ObukaRadionicaDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\ObukaRadionicaDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\ObukaRadionicaDto.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAmwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:15:09.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ObukaRadionica.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\ObukaRadionica.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Entiteti\\ObukaRadionica.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\ObukaRadionica.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Entiteti\\ObukaRadionica.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:14:47.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "SastanciController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\SastanciController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\SastanciController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\SastanciController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\SastanciController.cs",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAmwMkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:12:44.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "SastanakDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\SastanakDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\SastanakDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\SastanakDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\SastanakDto.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAmwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:12:30.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Sastanak.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\Sastanak.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Entiteti\\Sastanak.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\Sastanak.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Entiteti\\Sastanak.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T00:12:06.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "MobilnostiController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\MobilnostiController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\MobilnostiController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\MobilnostiController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\MobilnostiController.cs",
+              "ViewState": "AgIAAB8BAAAAAAAAAAAiwDgBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T23:33:37.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "MobilnostDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\MobilnostDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\MobilnostDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\MobilnostDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\MobilnostDto.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAuwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T23:33:05.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Mobilnost.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\Mobilnost.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Entiteti\\Mobilnost.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\Mobilnost.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Entiteti\\Mobilnost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T23:32:37.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "PatentiController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\PatentiController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\PatentiController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\PatentiController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\PatentiController.cs",
+              "ViewState": "AgIAAOEAAAAAAAAAAAAuwPwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T23:29:32.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "PatentDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\PatentDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\PatentDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\PatentDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\PatentDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T23:29:17.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Patent.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\Patent.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Entiteti\\Patent.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\Patent.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Entiteti\\Patent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T23:29:01.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "DatasetiController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\DatasetiController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\DatasetiController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\DatasetiController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\DatasetiController.cs",
+              "ViewState": "AgIAAM8AAAAAAAAAAAAAAOAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T23:23:49.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "DatasetDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\DatasetDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\DatasetDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\DatasetDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\DatasetDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T23:23:37.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Dataset.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\Dataset.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Entiteti\\Dataset.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\Dataset.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Entiteti\\Dataset.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T23:23:24.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "SoftverController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\SoftverController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\SoftverController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\SoftverController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\SoftverController.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAAAuwNAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T23:20:28.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "SoftverDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\SoftverDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\SoftverDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\SoftverDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\SoftverDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T23:20:03.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "Softver.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\Softver.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Entiteti\\Softver.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\Softver.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Entiteti\\Softver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T23:19:06.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "PublikacijeController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\PublikacijeController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\PublikacijeController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\PublikacijeController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\PublikacijeController.cs",
+              "ViewState": "AgIAANAAAAAAAAAAAAAAAN4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T23:16:02.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "PublikacijaDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\PublikacijaDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\PublikacijaDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\PublikacijaDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\PublikacijaDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T23:15:26.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "FinansijskiIzvoriController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\FinansijskiIzvoriController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\FinansijskiIzvoriController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\FinansijskiIzvoriController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\FinansijskiIzvoriController.cs",
+              "ViewState": "AgIAALMAAAAAAAAAAAAAAMMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T23:13:17.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "FinansijskiIzvorDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\FinansijskiIzvorDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\FinansijskiIzvorDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\FinansijskiIzvorDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\FinansijskiIzvorDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T23:13:02.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "FinansijskiIzvor.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\FinansijskiIzvor.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Entiteti\\FinansijskiIzvor.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\FinansijskiIzvor.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Entiteti\\FinansijskiIzvor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T23:12:23.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "AngazovanjeDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\AngazovanjeDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\AngazovanjeDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\AngazovanjeDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\AngazovanjeDto.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAuwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T23:10:47.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "Angazovanje.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\Angazovanje.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Entiteti\\Angazovanje.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\Angazovanje.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Entiteti\\Angazovanje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T23:10:27.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "AngazovanjaController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\AngazovanjaController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\AngazovanjaController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\AngazovanjaController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\AngazovanjaController.cs",
+              "ViewState": "AgIAAP8AAAAAAAAAAAAAAA0BAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T23:10:12.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "RezultatiController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\RezultatiController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\RezultatiController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\RezultatiController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\RezultatiController.cs",
+              "ViewState": "AgIAAGUBAAAAAAAAAAAAAHcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T23:05:23.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "RezultatDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\RezultatDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\RezultatDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\RezultatDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\RezultatDto.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAADIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T23:04:47.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "ZadaciController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\ZadaciController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\ZadaciController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\ZadaciController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\ZadaciController.cs",
+              "ViewState": "AgIAAAsBAAAAAAAAAAAAwBkBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T23:02:04.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "ZadatakDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\ZadatakDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\ZadatakDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\ZadatakDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\ZadatakDto.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAuwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T23:01:40.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "Zadatak.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\Zadatak.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Entiteti\\Zadatak.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\Zadatak.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Entiteti\\Zadatak.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T23:01:18.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "RadniPaketiController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\RadniPaketiController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\RadniPaketiController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\RadniPaketiController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\RadniPaketiController.cs",
+              "ViewState": "AgIAAEYBAAAAAAAAAAAAAFUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T22:57:10.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "RadniPaketDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\RadniPaketDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\RadniPaketDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\RadniPaketDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\RadniPaketDto.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAuwDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T22:56:53.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "RadniPaket.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\RadniPaket.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Entiteti\\RadniPaket.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\RadniPaket.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Entiteti\\RadniPaket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T22:56:32.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "OsobeController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\OsobeController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\OsobeController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\OsobeController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\OsobeController.cs",
+              "ViewState": "AgIAAP4AAAAAAAAAAAAAwA8BAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T22:53:46.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "OsobaDto.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\OsobaDto.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\OsobaDto.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\OsobaDto.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\OsobaDto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T22:52:56.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "Osoba.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\Osoba.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Entiteti\\Osoba.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Entiteti\\Osoba.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Entiteti\\Osoba.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T22:52:04.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "ProjektiController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\ProjektiController.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Controllers\\ProjektiController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Controllers\\ProjektiController.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Controllers\\ProjektiController.cs",
+              "ViewState": "AgIAAOAAAAAAAAAAAAAAAO0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T22:35:44.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "ProjekatDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\ProjekatDTO.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\DTO\\ProjekatDTO.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\DTO\\ProjekatDTO.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\DTO\\ProjekatDTO.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T22:35:14.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "DataLayer.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Databese\\DataLayer.cs",
+              "RelativeDocumentMoniker": "IstrazivackiProjektiWEB\\Databese\\DataLayer.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\IstrazivackiProjektiWEB\\IstrazivackiProjektiWEB\\Databese\\DataLayer.cs",
+              "RelativeToolTip": "IstrazivackiProjektiWEB\\Databese\\DataLayer.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAqwCAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T22:29:36.976Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

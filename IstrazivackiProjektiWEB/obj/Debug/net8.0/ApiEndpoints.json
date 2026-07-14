@@ -1,0 +1,3305 @@
+[
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.AdministrativnoOsobljeController",
+    "Method": "GetAll",
+    "RelativePath": "api/AdministrativnoOsoblje",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.AdministrativnoOsobljeDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.AdministrativnoOsobljeController",
+    "Method": "Create",
+    "RelativePath": "api/AdministrativnoOsoblje",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.AdministrativnoOsobljeUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.AdministrativnoOsobljeController",
+    "Method": "GetById",
+    "RelativePath": "api/AdministrativnoOsoblje/{idOsobe}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idOsobe",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.AdministrativnoOsobljeDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.AdministrativnoOsobljeController",
+    "Method": "Update",
+    "RelativePath": "api/AdministrativnoOsoblje/{idOsobe}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idOsobe",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.AdministrativnoOsobljeUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.AdministrativnoOsobljeController",
+    "Method": "Delete",
+    "RelativePath": "api/AdministrativnoOsoblje/{idOsobe}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idOsobe",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.AngazovanjaController",
+    "Method": "GetAll",
+    "RelativePath": "api/Angazovanja",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.AngazovanjeDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.AngazovanjaController",
+    "Method": "Create",
+    "RelativePath": "api/Angazovanja",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.AngazovanjeUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.AngazovanjaController",
+    "Method": "GetById",
+    "RelativePath": "api/Angazovanja/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.AngazovanjeDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.AngazovanjaController",
+    "Method": "Update",
+    "RelativePath": "api/Angazovanja/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.AngazovanjeUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.AngazovanjaController",
+    "Method": "Delete",
+    "RelativePath": "api/Angazovanja/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.DatasetiController",
+    "Method": "GetAll",
+    "RelativePath": "api/Dataseti",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.DatasetDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.DatasetiController",
+    "Method": "Create",
+    "RelativePath": "api/Dataseti",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.DatasetUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.DatasetiController",
+    "Method": "GetById",
+    "RelativePath": "api/Dataseti/{idRezultata}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idRezultata",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.DatasetDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.DatasetiController",
+    "Method": "Update",
+    "RelativePath": "api/Dataseti/{idRezultata}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idRezultata",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.DatasetUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.DatasetiController",
+    "Method": "Delete",
+    "RelativePath": "api/Dataseti/{idRezultata}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idRezultata",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.DiseminacioneAktivnostiController",
+    "Method": "GetAll",
+    "RelativePath": "api/DiseminacioneAktivnosti",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.DiseminacionaAktivnostDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.DiseminacioneAktivnostiController",
+    "Method": "Create",
+    "RelativePath": "api/DiseminacioneAktivnosti",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.DiseminacionaAktivnostUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.DiseminacioneAktivnostiController",
+    "Method": "GetById",
+    "RelativePath": "api/DiseminacioneAktivnosti/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.DiseminacionaAktivnostDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.DiseminacioneAktivnostiController",
+    "Method": "Update",
+    "RelativePath": "api/DiseminacioneAktivnosti/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.DiseminacionaAktivnostUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.DiseminacioneAktivnostiController",
+    "Method": "Delete",
+    "RelativePath": "api/DiseminacioneAktivnosti/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.DoktorandiController",
+    "Method": "GetAll",
+    "RelativePath": "api/Doktorandi",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.DoktorandDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.DoktorandiController",
+    "Method": "Create",
+    "RelativePath": "api/Doktorandi",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.DoktorandUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.DoktorandiController",
+    "Method": "GetById",
+    "RelativePath": "api/Doktorandi/{idOsobe}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idOsobe",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.DoktorandDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.DoktorandiController",
+    "Method": "Update",
+    "RelativePath": "api/Doktorandi/{idOsobe}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idOsobe",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.DoktorandUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.DoktorandiController",
+    "Method": "Delete",
+    "RelativePath": "api/Doktorandi/{idOsobe}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idOsobe",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.FinansijskiIzvoriController",
+    "Method": "GetAll",
+    "RelativePath": "api/FinansijskiIzvori",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.FinansijskiIzvorDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.FinansijskiIzvoriController",
+    "Method": "Create",
+    "RelativePath": "api/FinansijskiIzvori",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.FinansijskiIzvorUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.FinansijskiIzvoriController",
+    "Method": "GetById",
+    "RelativePath": "api/FinansijskiIzvori/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.FinansijskiIzvorDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.FinansijskiIzvoriController",
+    "Method": "Update",
+    "RelativePath": "api/FinansijskiIzvori/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.FinansijskiIzvorUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.FinansijskiIzvoriController",
+    "Method": "Delete",
+    "RelativePath": "api/FinansijskiIzvori/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.IndikatoriProjektaController",
+    "Method": "GetAll",
+    "RelativePath": "api/IndikatoriProjekta",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.IndikatorProjektaDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.IndikatoriProjektaController",
+    "Method": "Create",
+    "RelativePath": "api/IndikatoriProjekta",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.IndikatorProjektaUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.IndikatoriProjektaController",
+    "Method": "GetById",
+    "RelativePath": "api/IndikatoriProjekta/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.IndikatorProjektaDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.IndikatoriProjektaController",
+    "Method": "Update",
+    "RelativePath": "api/IndikatoriProjekta/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.IndikatorProjektaUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.IndikatoriProjektaController",
+    "Method": "Delete",
+    "RelativePath": "api/IndikatoriProjekta/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.IstrazivaciController",
+    "Method": "GetAll",
+    "RelativePath": "api/Istrazivaci",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.IstrazivacDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.IstrazivaciController",
+    "Method": "Create",
+    "RelativePath": "api/Istrazivaci",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.IstrazivacUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.IstrazivaciController",
+    "Method": "GetById",
+    "RelativePath": "api/Istrazivaci/{idOsobe}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idOsobe",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.IstrazivacDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.IstrazivaciController",
+    "Method": "Update",
+    "RelativePath": "api/Istrazivaci/{idOsobe}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idOsobe",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.IstrazivacUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.IstrazivaciController",
+    "Method": "Delete",
+    "RelativePath": "api/Istrazivaci/{idOsobe}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idOsobe",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.KontaktOsobePartneraController",
+    "Method": "GetAll",
+    "RelativePath": "api/KontaktOsobePartnera",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.KontaktOsobaPartneraDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.KontaktOsobePartneraController",
+    "Method": "Create",
+    "RelativePath": "api/KontaktOsobePartnera",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.KontaktOsobaPartneraUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.KontaktOsobePartneraController",
+    "Method": "GetById",
+    "RelativePath": "api/KontaktOsobePartnera/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.KontaktOsobaPartneraDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.KontaktOsobePartneraController",
+    "Method": "Update",
+    "RelativePath": "api/KontaktOsobePartnera/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.KontaktOsobaPartneraUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.KontaktOsobePartneraController",
+    "Method": "Delete",
+    "RelativePath": "api/KontaktOsobePartnera/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.KonzorcioniUgovoriController",
+    "Method": "GetAll",
+    "RelativePath": "api/KonzorcioniUgovori",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.KonzorcioniUgovorDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.KonzorcioniUgovoriController",
+    "Method": "Create",
+    "RelativePath": "api/KonzorcioniUgovori",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.KonzorcioniUgovorUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.KonzorcioniUgovoriController",
+    "Method": "GetById",
+    "RelativePath": "api/KonzorcioniUgovori/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.KonzorcioniUgovorDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.KonzorcioniUgovoriController",
+    "Method": "Update",
+    "RelativePath": "api/KonzorcioniUgovori/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.KonzorcioniUgovorUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.KonzorcioniUgovoriController",
+    "Method": "Delete",
+    "RelativePath": "api/KonzorcioniUgovori/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.MedjunarodniProjektiController",
+    "Method": "GetAll",
+    "RelativePath": "api/MedjunarodniProjekti",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.MedjunarodniProjekatDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.MedjunarodniProjektiController",
+    "Method": "Create",
+    "RelativePath": "api/MedjunarodniProjekti",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.MedjunarodniProjekatUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.MedjunarodniProjektiController",
+    "Method": "GetById",
+    "RelativePath": "api/MedjunarodniProjekti/{idProjekta}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idProjekta",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.MedjunarodniProjekatDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.MedjunarodniProjektiController",
+    "Method": "Update",
+    "RelativePath": "api/MedjunarodniProjekti/{idProjekta}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idProjekta",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.MedjunarodniProjekatUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.MedjunarodniProjektiController",
+    "Method": "Delete",
+    "RelativePath": "api/MedjunarodniProjekti/{idProjekta}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idProjekta",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.MobilnostiController",
+    "Method": "GetAll",
+    "RelativePath": "api/Mobilnosti",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.MobilnostDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.MobilnostiController",
+    "Method": "Create",
+    "RelativePath": "api/Mobilnosti",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.MobilnostUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.MobilnostiController",
+    "Method": "GetById",
+    "RelativePath": "api/Mobilnosti/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.MobilnostDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.MobilnostiController",
+    "Method": "Update",
+    "RelativePath": "api/Mobilnosti/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.MobilnostUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.MobilnostiController",
+    "Method": "Delete",
+    "RelativePath": "api/Mobilnosti/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.ObukeRadioniceController",
+    "Method": "GetAll",
+    "RelativePath": "api/ObukeRadionice",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.ObukaRadionicaDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.ObukeRadioniceController",
+    "Method": "Create",
+    "RelativePath": "api/ObukeRadionice",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.ObukaRadionicaUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.ObukeRadioniceController",
+    "Method": "GetById",
+    "RelativePath": "api/ObukeRadionice/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.ObukaRadionicaDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.ObukeRadioniceController",
+    "Method": "Update",
+    "RelativePath": "api/ObukeRadionice/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.ObukaRadionicaUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.ObukeRadioniceController",
+    "Method": "Delete",
+    "RelativePath": "api/ObukeRadionice/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.OsobeController",
+    "Method": "GetAll",
+    "RelativePath": "api/Osobe",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.OsobaDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.OsobeController",
+    "Method": "Create",
+    "RelativePath": "api/Osobe",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.OsobaUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.OsobeController",
+    "Method": "GetById",
+    "RelativePath": "api/Osobe/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.OsobaDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.OsobeController",
+    "Method": "Update",
+    "RelativePath": "api/Osobe/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.OsobaUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.OsobeController",
+    "Method": "Delete",
+    "RelativePath": "api/Osobe/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.PartneriRadniPaketiController",
+    "Method": "GetAll",
+    "RelativePath": "api/PartneriRadniPaketi",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.PartnerRadniPaketDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.PartneriRadniPaketiController",
+    "Method": "Create",
+    "RelativePath": "api/PartneriRadniPaketi",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.PartnerRadniPaketUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.PartneriRadniPaketiController",
+    "Method": "GetById",
+    "RelativePath": "api/PartneriRadniPaketi/{idPartnera}/{idRadnogPaketa}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idPartnera",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idRadnogPaketa",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.PartnerRadniPaketDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.PartneriRadniPaketiController",
+    "Method": "Update",
+    "RelativePath": "api/PartneriRadniPaketi/{idPartnera}/{idRadnogPaketa}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idPartnera",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idRadnogPaketa",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.PartnerRadniPaketUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.PartneriRadniPaketiController",
+    "Method": "Delete",
+    "RelativePath": "api/PartneriRadniPaketi/{idPartnera}/{idRadnogPaketa}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idPartnera",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idRadnogPaketa",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.PartneriUKonzorcijumuController",
+    "Method": "GetAll",
+    "RelativePath": "api/PartneriUKonzorcijumu",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.PartnerUKonzorcijumuDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.PartneriUKonzorcijumuController",
+    "Method": "Create",
+    "RelativePath": "api/PartneriUKonzorcijumu",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.PartnerUKonzorcijumuUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.PartneriUKonzorcijumuController",
+    "Method": "GetById",
+    "RelativePath": "api/PartneriUKonzorcijumu/{idUgovora}/{idPartnera}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idUgovora",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idPartnera",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.PartnerUKonzorcijumuDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.PartneriUKonzorcijumuController",
+    "Method": "Update",
+    "RelativePath": "api/PartneriUKonzorcijumu/{idUgovora}/{idPartnera}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idUgovora",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idPartnera",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.PartnerUKonzorcijumuUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.PartneriUKonzorcijumuController",
+    "Method": "Delete",
+    "RelativePath": "api/PartneriUKonzorcijumu/{idUgovora}/{idPartnera}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idUgovora",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idPartnera",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.PatentiController",
+    "Method": "GetAll",
+    "RelativePath": "api/Patenti",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.PatentDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.PatentiController",
+    "Method": "Create",
+    "RelativePath": "api/Patenti",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.PatentUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.PatentiController",
+    "Method": "GetById",
+    "RelativePath": "api/Patenti/{idRezultata}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idRezultata",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.PatentDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.PatentiController",
+    "Method": "Update",
+    "RelativePath": "api/Patenti/{idRezultata}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idRezultata",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.PatentUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.PatentiController",
+    "Method": "Delete",
+    "RelativePath": "api/Patenti/{idRezultata}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idRezultata",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.ProjektiController",
+    "Method": "GetAll",
+    "RelativePath": "api/Projekti",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.ProjekatDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.ProjektiController",
+    "Method": "Create",
+    "RelativePath": "api/Projekti",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.ProjekatUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.ProjektiController",
+    "Method": "GetById",
+    "RelativePath": "api/Projekti/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.ProjekatDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.ProjektiController",
+    "Method": "Update",
+    "RelativePath": "api/Projekti/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.ProjekatUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.ProjektiController",
+    "Method": "Delete",
+    "RelativePath": "api/Projekti/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.PublikacijeController",
+    "Method": "GetAll",
+    "RelativePath": "api/Publikacije",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.PublikacijaDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.PublikacijeController",
+    "Method": "Create",
+    "RelativePath": "api/Publikacije",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.PublikacijaUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.PublikacijeController",
+    "Method": "GetById",
+    "RelativePath": "api/Publikacije/{idRezultata}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idRezultata",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.PublikacijaDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.PublikacijeController",
+    "Method": "Update",
+    "RelativePath": "api/Publikacije/{idRezultata}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idRezultata",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.PublikacijaUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.PublikacijeController",
+    "Method": "Delete",
+    "RelativePath": "api/Publikacije/{idRezultata}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idRezultata",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RadniPaketiController",
+    "Method": "GetAll",
+    "RelativePath": "api/RadniPaketi",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.RadniPaketDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RadniPaketiController",
+    "Method": "Create",
+    "RelativePath": "api/RadniPaketi",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.RadniPaketUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RadniPaketiController",
+    "Method": "GetById",
+    "RelativePath": "api/RadniPaketi/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.RadniPaketDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RadniPaketiController",
+    "Method": "Update",
+    "RelativePath": "api/RadniPaketi/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.RadniPaketUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RadniPaketiController",
+    "Method": "Delete",
+    "RelativePath": "api/RadniPaketi/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RezultatFinansiranjeController",
+    "Method": "GetAll",
+    "RelativePath": "api/RezultatFinansiranje",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.RezultatFinansiranjeDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RezultatFinansiranjeController",
+    "Method": "Create",
+    "RelativePath": "api/RezultatFinansiranje",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.RezultatFinansiranjeUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RezultatFinansiranjeController",
+    "Method": "GetById",
+    "RelativePath": "api/RezultatFinansiranje/{idRezultata}/{idFinansijskogIzvora}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idRezultata",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idFinansijskogIzvora",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.RezultatFinansiranjeDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RezultatFinansiranjeController",
+    "Method": "Update",
+    "RelativePath": "api/RezultatFinansiranje/{idRezultata}/{idFinansijskogIzvora}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idRezultata",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idFinansijskogIzvora",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.RezultatFinansiranjeUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RezultatFinansiranjeController",
+    "Method": "Delete",
+    "RelativePath": "api/RezultatFinansiranje/{idRezultata}/{idFinansijskogIzvora}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idRezultata",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idFinansijskogIzvora",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RezultatiController",
+    "Method": "GetAll",
+    "RelativePath": "api/Rezultati",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.RezultatDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RezultatiController",
+    "Method": "Create",
+    "RelativePath": "api/Rezultati",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.RezultatUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RezultatiController",
+    "Method": "GetById",
+    "RelativePath": "api/Rezultati/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.RezultatDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RezultatiController",
+    "Method": "Update",
+    "RelativePath": "api/Rezultati/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.RezultatUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RezultatiController",
+    "Method": "Delete",
+    "RelativePath": "api/Rezultati/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RezultatIstrazivaciController",
+    "Method": "GetAll",
+    "RelativePath": "api/RezultatIstrazivaci",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.RezultatIstrazivacDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RezultatIstrazivaciController",
+    "Method": "Create",
+    "RelativePath": "api/RezultatIstrazivaci",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.RezultatIstrazivacUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RezultatIstrazivaciController",
+    "Method": "GetById",
+    "RelativePath": "api/RezultatIstrazivaci/{idRezultata}/{idOsobe}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idRezultata",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idOsobe",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.RezultatIstrazivacDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RezultatIstrazivaciController",
+    "Method": "Update",
+    "RelativePath": "api/RezultatIstrazivaci/{idRezultata}/{idOsobe}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idRezultata",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idOsobe",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.RezultatIstrazivacUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RezultatIstrazivaciController",
+    "Method": "Delete",
+    "RelativePath": "api/RezultatIstrazivaci/{idRezultata}/{idOsobe}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idRezultata",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idOsobe",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RezultatiZadaciController",
+    "Method": "GetAll",
+    "RelativePath": "api/RezultatiZadaci",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.RezultatZadatakDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RezultatiZadaciController",
+    "Method": "Create",
+    "RelativePath": "api/RezultatiZadaci",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.RezultatZadatakUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RezultatiZadaciController",
+    "Method": "GetById",
+    "RelativePath": "api/RezultatiZadaci/{idRezultata}/{idZadatka}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idRezultata",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idZadatka",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.RezultatZadatakDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RezultatiZadaciController",
+    "Method": "Update",
+    "RelativePath": "api/RezultatiZadaci/{idRezultata}/{idZadatka}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idRezultata",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idZadatka",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.RezultatZadatakUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RezultatiZadaciController",
+    "Method": "Delete",
+    "RelativePath": "api/RezultatiZadaci/{idRezultata}/{idZadatka}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idRezultata",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idZadatka",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RezultatPartneriController",
+    "Method": "GetAll",
+    "RelativePath": "api/RezultatPartneri",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.RezultatPartnerDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RezultatPartneriController",
+    "Method": "Create",
+    "RelativePath": "api/RezultatPartneri",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.RezultatPartnerUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RezultatPartneriController",
+    "Method": "GetById",
+    "RelativePath": "api/RezultatPartneri/{idRezultata}/{idPartnera}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idRezultata",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idPartnera",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.RezultatPartnerDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RezultatPartneriController",
+    "Method": "Update",
+    "RelativePath": "api/RezultatPartneri/{idRezultata}/{idPartnera}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idRezultata",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idPartnera",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.RezultatPartnerUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.RezultatPartneriController",
+    "Method": "Delete",
+    "RelativePath": "api/RezultatPartneri/{idRezultata}/{idPartnera}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idRezultata",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idPartnera",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.SastanciController",
+    "Method": "GetAll",
+    "RelativePath": "api/Sastanci",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.SastanakDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.SastanciController",
+    "Method": "Create",
+    "RelativePath": "api/Sastanci",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.SastanakUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.SastanciController",
+    "Method": "GetById",
+    "RelativePath": "api/Sastanci/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.SastanakDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.SastanciController",
+    "Method": "Update",
+    "RelativePath": "api/Sastanci/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.SastanakUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.SastanciController",
+    "Method": "Delete",
+    "RelativePath": "api/Sastanci/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.SoftverController",
+    "Method": "GetAll",
+    "RelativePath": "api/Softver",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.SoftverDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.SoftverController",
+    "Method": "Create",
+    "RelativePath": "api/Softver",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.SoftverUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.SoftverController",
+    "Method": "GetById",
+    "RelativePath": "api/Softver/{idRezultata}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idRezultata",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.SoftverDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.SoftverController",
+    "Method": "Update",
+    "RelativePath": "api/Softver/{idRezultata}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idRezultata",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.SoftverUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.SoftverController",
+    "Method": "Delete",
+    "RelativePath": "api/Softver/{idRezultata}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idRezultata",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.SpoljniSaradniciController",
+    "Method": "GetAll",
+    "RelativePath": "api/SpoljniSaradnici",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.SpoljniSaradnikDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.SpoljniSaradniciController",
+    "Method": "Create",
+    "RelativePath": "api/SpoljniSaradnici",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.SpoljniSaradnikUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.SpoljniSaradniciController",
+    "Method": "GetById",
+    "RelativePath": "api/SpoljniSaradnici/{idOsobe}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idOsobe",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.SpoljniSaradnikDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.SpoljniSaradniciController",
+    "Method": "Update",
+    "RelativePath": "api/SpoljniSaradnici/{idOsobe}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idOsobe",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.SpoljniSaradnikUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.SpoljniSaradniciController",
+    "Method": "Delete",
+    "RelativePath": "api/SpoljniSaradnici/{idOsobe}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idOsobe",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.UcescaNaObuciController",
+    "Method": "GetAll",
+    "RelativePath": "api/UcescaNaObuci",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.UcesceNaObuciDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.UcescaNaObuciController",
+    "Method": "Create",
+    "RelativePath": "api/UcescaNaObuci",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.UcesceNaObuciUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.UcescaNaObuciController",
+    "Method": "GetById",
+    "RelativePath": "api/UcescaNaObuci/{idObuke}/{idOsobe}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idObuke",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idOsobe",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.UcesceNaObuciDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.UcescaNaObuciController",
+    "Method": "Update",
+    "RelativePath": "api/UcescaNaObuci/{idObuke}/{idOsobe}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idObuke",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idOsobe",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.UcesceNaObuciUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.UcescaNaObuciController",
+    "Method": "Delete",
+    "RelativePath": "api/UcescaNaObuci/{idObuke}/{idOsobe}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idObuke",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idOsobe",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.UcescaPartneraNaProjektuController",
+    "Method": "GetAll",
+    "RelativePath": "api/UcescaPartneraNaProjektu",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.UcescePartneraNaProjektuDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.UcescaPartneraNaProjektuController",
+    "Method": "Create",
+    "RelativePath": "api/UcescaPartneraNaProjektu",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.UcescePartneraNaProjektuUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.UcescaPartneraNaProjektuController",
+    "Method": "GetById",
+    "RelativePath": "api/UcescaPartneraNaProjektu/{idProjekta}/{idPartnera}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idProjekta",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idPartnera",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.UcescePartneraNaProjektuDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.UcescaPartneraNaProjektuController",
+    "Method": "Update",
+    "RelativePath": "api/UcescaPartneraNaProjektu/{idProjekta}/{idPartnera}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idProjekta",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idPartnera",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.UcescePartneraNaProjektuUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.UcescaPartneraNaProjektuController",
+    "Method": "Delete",
+    "RelativePath": "api/UcescaPartneraNaProjektu/{idProjekta}/{idPartnera}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idProjekta",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idPartnera",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.UcesniciSastankaController",
+    "Method": "GetAll",
+    "RelativePath": "api/UcesniciSastanka",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.UcesnikSastankaDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.UcesniciSastankaController",
+    "Method": "Create",
+    "RelativePath": "api/UcesniciSastanka",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.UcesnikSastankaUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.UcesniciSastankaController",
+    "Method": "GetById",
+    "RelativePath": "api/UcesniciSastanka/{idSastanka}/{idOsobe}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idSastanka",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idOsobe",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.UcesnikSastankaDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.UcesniciSastankaController",
+    "Method": "Update",
+    "RelativePath": "api/UcesniciSastanka/{idSastanka}/{idOsobe}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idSastanka",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idOsobe",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.UcesnikSastankaUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.UcesniciSastankaController",
+    "Method": "Delete",
+    "RelativePath": "api/UcesniciSastanka/{idSastanka}/{idOsobe}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idSastanka",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idOsobe",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.ZadaciController",
+    "Method": "GetAll",
+    "RelativePath": "api/Zadaci",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IstrazivackiProjekti.WebAPI.DTOs.ZadatakDto, IstrazivackiProjektiWEB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.ZadaciController",
+    "Method": "Create",
+    "RelativePath": "api/Zadaci",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.ZadatakUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.ZadaciController",
+    "Method": "GetById",
+    "RelativePath": "api/Zadaci/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.ZadatakDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.ZadaciController",
+    "Method": "Update",
+    "RelativePath": "api/Zadaci/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "IstrazivackiProjekti.WebAPI.DTOs.ZadatakUpsertDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstrazivackiProjekti.WebAPI.Controllers.ZadaciController",
+    "Method": "Delete",
+    "RelativePath": "api/Zadaci/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
